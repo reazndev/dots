@@ -9,6 +9,7 @@ require("config.tree")
 require("config.lsp")
 require("config.snacks")
 require("config.markdown")
+require("config.svg")
 
 -- Prose files: `=` wraps to textwidth instead of re-indenting
 vim.api.nvim_create_autocmd("FileType", {

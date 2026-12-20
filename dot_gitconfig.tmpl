@@ -1,0 +1,15 @@
+[user]
+	email = 142885331+reazndev@users.noreply.github.com
+	name = reazndev
+{{- if eq .chezmoi.hostname "ruby" }}
+	signingkey = {{ .chezmoi.homeDir }}/.ssh/id_ed25519_sk_main.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = {{ .chezmoi.homeDir }}/.ssh/allowed_signers
+	program = {{ .chezmoi.homeDir }}/.local/bin/git-sign-sk
+{{- end }}

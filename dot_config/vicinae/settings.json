@@ -1,0 +1,370 @@
+// This configuration is merged with the default vicinae configuration file, which you can obtain by running the `vicinae config default` command.
+// Every item defined in this file takes precedence over the values defined in the default config or any other imported file.
+//
+// You can make manual edits to this file, however you should keep in mind that this file may be written to by vicinae when a configuration change is made through the GUI.
+// When that happens, any custom comments or formatting will be lost.
+//
+// If you want to maintain a configuration file with your own comments and formatting, you should create a separate file and add it to the 'imports' array.
+//
+// Learn more about configuration at https://docs.vicinae.com/config
+
+{
+   "$schema": "https://vicinae.com/schemas/config.json",
+   "font": {
+      "normal": {
+         "family": "Liberation Sans"
+      }
+   },
+   "theme": {
+      "dark": {
+         "name": "warm-neutral",
+         "icon_theme": "MacTahoe-dark"
+      }
+   },
+   "telemetry": {
+      "system_info": false
+   },
+   "launcher_window": {
+      "rounding": 24,
+      "opacity": 1,
+      "client_side_decorations": {
+         "border_width": 1
+      },
+      "compact_mode": {
+         "enabled": true
+      },
+      "floating_status_bar": true
+   },
+   "providers": {
+      "@Sn0wye/store.raycast.lucide-icons": {
+         "entrypoints": {
+            "index": {
+               "alias": "lc"
+            }
+         }
+      },
+      "@adrian-schnell/store.raycast.simplelogin": {
+         "preferences": {
+            "app_url": "https://app.simplelogin.io",
+            "mode": "https://app.simplelogin.io"
+         }
+      },
+      "@jomifepe/store.raycast.bitwarden": {
+         "preferences": {
+            "cliPath": "/usr/bin/bw",
+            "serverUrl": "https://vault.bitwarden.eu",
+            "syncOnLaunch": true,
+            "fetchFavicons": true,
+            "repromptIgnoreDuration": "-1",
+            "windowActionOnCopy": "close",
+            "shouldCacheVaultItems": true
+         },
+         "entrypoints": {
+            "create-folder": {
+               "enabled": false
+            },
+            "lock-vault": {
+               "enabled": false
+            },
+            "logout-vault": {
+               "enabled": false
+            },
+            "receive-send": {
+               "enabled": false
+            },
+            "search": {
+               "alias": "pw"
+            },
+            "search-sends": {
+               "enabled": false
+            }
+         }
+      },
+      "@leonkohli/store.vicinae.process-manager": {
+         "preferences": {
+            "refresh-interval": "2000",
+            "sort-by-memory": true,
+            "show-system-processes": false,
+            "show-pid": true,
+            "show-path": false,
+            "search-in-paths": true,
+            "search-in-pid": true,
+            "close-window-after-kill": false,
+            "clear-search-after-kill": false,
+            "process-limit": "100"
+         },
+         "entrypoints": {
+            "kill": {
+               "alias": "kill"
+            }
+         }
+      },
+      "@mmazzarolo/store.raycast.unicode-symbols": {
+         "entrypoints": {
+            "index": {
+               "alias": "uni"
+            }
+         }
+      },
+      "@rithvikvibhu/store.vicinae.arch-packages": {
+         "entrypoints": {
+            "search-arch-packages": {
+               "alias": "aur"
+            }
+         }
+      },
+      "@sovereign/store.vicinae.awww-switcher": {
+         "preferences": {
+            "wallpaperPath": "/home/reazn/Pictures/Wallpaper",
+            "postCommand": ""
+         }
+      },
+      "@thomaslombart/store.raycast.github": {
+         "entrypoints": {
+            "create-issue": {
+               "enabled": false
+            },
+            "create-pull-request": {
+               "enabled": false
+            },
+            "create-release": {
+               "enabled": false
+            },
+            "dispatch-workflow": {
+               "enabled": false
+            },
+            "download-repository": {
+               "enabled": false
+            },
+            "my-issues": {
+               "enabled": false
+            },
+            "my-packages": {
+               "enabled": false
+            },
+            "my-projects": {
+               "enabled": false
+            },
+            "my-pull-requests": {
+               "enabled": false
+            },
+            "my-starred-repositories": {
+               "enabled": true
+            },
+            "search-pull-requests": {
+               "enabled": false
+            },
+            "search-repositories": {
+               "alias": "repo"
+            }
+         }
+      },
+      "ai": {
+         "enabled": true,
+         "preferences": {
+            "providers": {
+               "claude-code": {
+                  "type": "claude-code",
+                  "fields": {}
+               }
+            },
+            "defaultModel": "claude-code:fable",
+            "instructions": "",
+            "enableTools": true
+         },
+         "entrypoints": {
+            "chat": {
+               "enabled": false
+            },
+            "create-command": {
+               "enabled": false
+            },
+            "last-chat": {
+               "enabled": false
+            },
+            "manage-commands": {
+               "enabled": false
+            }
+         }
+      },
+      "applications": {
+         "entrypoints": {
+            "assistant": {
+               "enabled": false
+            },
+            "auto-cpufreq-gtk": {
+               "enabled": false
+            },
+            "cmake-gui": {
+               "enabled": false
+            },
+            "com.github.xournalpp.xournalpp": {
+               "enabled": false
+            },
+            "designer": {
+               "enabled": false
+            },
+            "dev.zed.Zed-Preview": {
+               "alias": "zd"
+            },
+            "dsh-desktop-next": {
+               "enabled": false
+            },
+            "helium": {
+               "alias": "h"
+            },
+            "linguist": {
+               "enabled": false
+            },
+            "lstopo": {
+               "enabled": false
+            },
+            "openwhispr": {
+               "enabled": false
+            },
+            "org.chipass.ChiPass": {
+               "enabled": false
+            },
+            "org.kde.ark": {
+               "enabled": false
+            },
+            "otus-android-studio": {
+               "enabled": false
+            },
+            "qdbusviewer": {
+               "enabled": false
+            },
+            "qv4l2": {
+               "enabled": false
+            },
+            "qvidcap": {
+               "enabled": false
+            },
+            "scrcpy-console": {
+               "enabled": false
+            },
+            "spotify-launcher": {
+               "alias": "sp"
+            },
+            "t3-ruby-hyprland": {
+               "enabled": false
+            },
+            "t3code-nightly": {
+               "alias": "t3"
+            }
+         }
+      },
+      "browser-extension": {
+         "entrypoints": {
+            "browse-tabs": {
+               "enabled": false
+            },
+            "shortcut-active-tab": {
+               "enabled": false
+            }
+         }
+      },
+      "clipboard": {
+         "entrypoints": {
+            "history": {
+               "alias": "k"
+            }
+         }
+      },
+      "core": {
+         "entrypoints": {
+            "about": {
+               "enabled": false
+            },
+            "documentation": {
+               "enabled": false
+            },
+            "keybind-settings": {
+               "enabled": false
+            },
+            "list-extensions": {
+               "enabled": false
+            },
+            "manage-fallback": {
+               "enabled": false
+            },
+            "oauth-token-store": {
+               "enabled": false
+            },
+            "refresh-apps": {
+               "enabled": false
+            },
+            "report-bug": {
+               "enabled": false
+            },
+            "settings": {
+               "enabled": false
+            },
+            "sponsor": {
+               "enabled": false
+            }
+         }
+      },
+      "developer": {
+         "enabled": false
+      },
+      "dictation": {
+         "enabled": false
+      },
+      "power": {
+         "entrypoints": {
+            "hibernate": {
+               "enabled": false
+            },
+            "lock": {
+               "enabled": false
+            },
+            "sleep": {
+               "enabled": true
+            },
+            "soft-reboot": {
+               "enabled": false
+            },
+            "suspend": {
+               "enabled": false
+            }
+         }
+      },
+      "snippets": {
+         "enabled": false,
+         "preferences": {
+            "enabled": true,
+            "undo": true,
+            "layout": "",
+            "prePasteDelay": "0",
+            "keyDelay": "2"
+         }
+      },
+      "system": {
+         "entrypoints": {
+            "browse-apps": {
+               "enabled": true
+            },
+            "set-default-browser": {
+               "enabled": false
+            },
+            "set-default-terminal": {
+               "enabled": false
+            }
+         }
+      },
+      "wm": {
+         "entrypoints": {
+            "switch-windows": {
+               "enabled": false
+            },
+            "switch-workspaces": {
+               "enabled": true
+            },
+            "toggle-fullscreen": {
+               "enabled": false
+            }
+         }
+      }
+   }
+}

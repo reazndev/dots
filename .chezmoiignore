@@ -1,0 +1,19 @@
+README.md
+
+# The laptop (ruby) has the desktop. Other hosts, such as the dev server, get only the shell setup.
+{{ if ne .chezmoi.hostname "ruby" }}
+.config/fastfetch
+.config/ghostty
+.config/gtk-3.0
+.config/gtk-4.0
+.config/hypr
+.config/kdeglobals
+.config/kitty
+.config/spicetify
+.config/vesktop
+.config/vicinae
+.config/zed
+# Points SSH_AUTH_SOCK at the laptop's systemd agent, which would break agent forwarding over SSH.
+.config/fish/conf.d/ssh-agent.fish
+.ssh
+{{ end }}

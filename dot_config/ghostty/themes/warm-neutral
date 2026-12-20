@@ -1,0 +1,25 @@
+# Fixed warm neutral theme with pastel ANSI colors.
+background = #161515
+foreground = #cac3ca
+selection-background = #373536
+selection-foreground = #cac3ca
+cursor-color = #cac3ca
+cursor-text = #161515
+
+# Black, red, green, yellow, blue, magenta, cyan, white; then bright variants.
+palette = 0=#161515
+palette = 1=#e6a0a8
+palette = 2=#a8c7a0
+palette = 3=#e5c890
+palette = 4=#a6bfe5
+palette = 5=#c6afe0
+palette = 6=#9ecfd0
+palette = 7=#cac3ca
+palette = 8=#777077
+palette = 9=#f1b5bd
+palette = 10=#bedbb5
+palette = 11=#f1dba9
+palette = 12=#bdd1f0
+palette = 13=#dac4ef
+palette = 14=#b6e2e2
+palette = 15=#e5dfe5

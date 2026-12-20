@@ -1,0 +1,59 @@
+/* Fixed neutral dark palette for GTK and the Qt GTK theme bridge. */
+
+/* GTK 3 Core Variables */
+@define-color theme_bg_color #161515;
+@define-color theme_fg_color #cac3ca;
+@define-color theme_base_color #161515;
+@define-color theme_alternate_base_color #161515;
+@define-color theme_text_color #cac3ca;
+@define-color theme_selected_bg_color #373536;
+@define-color theme_selected_fg_color #cac3ca;
+@define-color theme_view_bg_color #161515;
+@define-color theme_view_alternate_bg_color #161515;
+@define-color theme_view_text_color #cac3ca;
+@define-color theme_header_background #161515;
+@define-color theme_header_foreground #cac3ca;
+@define-color theme_sidebar_background #161515;
+@define-color theme_sidebar_foreground #cac3ca;
+
+/* GTK 3 Muted States & Borders */
+@define-color insensitive_bg_color #161515;
+@define-color insensitive_fg_color #cac3ca;
+@define-color insensitive_base_color #161515;
+@define-color borders #373536;
+@define-color outline #373536;
+
+/* GTK 4 / Libadwaita Core Overrides */
+@define-color window_bg_color #161515;
+@define-color window_fg_color #cac3ca;
+@define-color view_bg_color #161515;
+@define-color view_alternate_bg_color #161515;
+@define-color view_fg_color #cac3ca;
+@define-color headerbar_bg_color #161515;
+@define-color headerbar_fg_color #cac3ca;
+@define-color sidebar_bg_color #161515;
+@define-color sidebar_fg_color #cac3ca;
+@define-color card_bg_color #373536;
+@define-color card_fg_color #cac3ca;
+@define-color popover_bg_color #373536;
+@define-color popover_fg_color #cac3ca;
+
+/* Libadwaita Selection & Accent Highlights */
+@define-color accent_color #373536;
+@define-color accent_bg_color #373536;
+@define-color accent_fg_color #cac3ca;
+
+/* Keep Qt's GTK platform theme from exporting the wrong AlternateBase. */
+treeview.view,
+treeview.view row,
+list,
+list row {
+  background-color: @theme_base_color;
+  color: @theme_text_color;
+}
+
+treeview.view row:nth-child(even),
+list row:nth-child(even) {
+  background-color: @theme_alternate_base_color;
+  color: @theme_text_color;
+}

@@ -1,0 +1,28 @@
+# T3 Code agents (anything T3 starts has T3CODE_CLI_PATH) use a key that needs no touch.
+Match host github.com exec "test -n \"$T3CODE_CLI_PATH\""
+  IdentityFile ~/.ssh/id_ed25519_agent
+  IdentitiesOnly yes
+
+Host github.com
+  IdentityFile ~/.ssh/id_ed25519_sk_main
+  IdentityFile ~/.ssh/id_ed25519_sk_backup
+  IdentityFile ~/.ssh/id_ed25519.pub
+Host vps
+    HostName {{ .vps_host }}
+    User reazn
+    IdentityFile ~/.ssh/id_ed25519_sk_main
+    IdentityFile ~/.ssh/id_ed25519_sk_backup
+    IdentityFile ~/.ssh/id_ed25519.pub
+    IdentitiesOnly yes
+
+# Added by t3-server/ghostty-dev.sh. Splits in the dev Ghostty share one connection.
+Host dev
+  HostName 192.168.1.25
+  User reazn
+  IdentityFile ~/.ssh/id_ed25519_sk_main
+  IdentityFile ~/.ssh/id_ed25519_sk_backup
+  IdentityFile ~/.ssh/id_ed25519.pub
+  ControlMaster auto
+  ControlPath ~/.ssh/cm-%C
+  ControlPersist 10m
+  ServerAliveInterval 30

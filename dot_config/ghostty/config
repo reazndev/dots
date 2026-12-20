@@ -1,0 +1,21 @@
+# Ghostty configuration
+command = /usr/bin/fish
+theme = "/home/reazn/.config/ghostty/themes/warm-neutral"
+background-opacity = 1
+font-family = Paper Mono
+font-size = 11.5
+
+# Space between terminal text and the window edges (points).
+window-padding-x = 10
+window-padding-y = 8
+window-padding-balance = true
+
+keybind = shift+alt+r=new_split:right
+keybind = shift+alt+d=new_split:down
+keybind = shift+alt+w=close_surface
+
+keybind = shift+alt+h=goto_split:left
+keybind = shift+alt+j=goto_split:down
+keybind = shift+alt+k=goto_split:up
+keybind = shift+alt+l=goto_split:right
+keybind = shift+alt+tab=goto_split:next
